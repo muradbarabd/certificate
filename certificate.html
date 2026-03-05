@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate - CERT-2026-0001</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .certificate-container {
+            background: #fff;
+            border: 8px double #1a5276;
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            color: #1a5276;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #1a5276;
+            padding-bottom: 15px;
+        }
+
+        .certificate-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .certificate-table th,
+        .certificate-table td {
+            border: 1px solid #1a5276;
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        .certificate-table th {
+            background-color: #1a5276;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .certificate-table th:first-child {
+            width: 40%;
+        }
+
+        .certificate-table td:first-child {
+            font-weight: bold;
+            background-color: #eaf2f8;
+            color: #1a5276;
+        }
+
+        .certificate-table td:last-child {
+            background-color: #fdfefe;
+        }
+
+        .certificate-table tr:hover td {
+            background-color: #d4e6f1;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #1a5276;
+        }
+
+        .footer a {
+            color: #1a5276;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .certificate-no {
+            font-size: 16px;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        .qr-section {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px dashed #1a5276;
+        }
+
+        .qr-section h3 {
+            color: #1a5276;
+            margin-bottom: 15px;
+        }
+
+        #qrcode {
+            display: inline-block;
+            padding: 10px;
+            background: white;
+            border: 2px solid #1a5276;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="certificate-container">
+        <!-- Heading -->
+        <h1 class="heading">CERTIFICATE</h1>
+
+        <!-- Certificate Table -->
+        <table class="certificate-table">
+            <thead>
+                <tr>
+                    <th>Heading</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Name</td>
+                    <td>Md. X man</td>
+                </tr>
+                <tr>
+                    <td>Father Name</td>
+                    <td>Md. Y man</td>
+                </tr>
+                <tr>
+                    <td>Mother Name</td>
+                    <td>Mrs. Z woman</td>
+                </tr>
+                <tr>
+                    <td>Date of Birth</td>
+                    <td>00/00/0000</td>
+                </tr>
+                <tr>
+                    <td>Issue Date</td>
+                    <td>00/00/0000</td>
+                </tr>
+                <tr>
+                    <td>Purpose of Certificate</td>
+                    <td>Inspection</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Footer -->
+        <div class="footer">
+            <a href="http://www.shippinginspectionbd.com" target="_blank">
+                Certificate No:
+            </a>
+
+        </div>
+
+
+</body>
+
+</html>
+
+
+<!-- QR Code Section -->
+<!-- <div class="qr-section">
+            <h3>Scan QR Code to Verify Certificate</h3>
+            <div id="qrcode"></div>
+        </div>
+    </div>
+    
+    <script>
+        // Generate QR Code with the certificate URL
+        var qrcode = new QRCode(document.getElementById("qrcode"), {
+            text: "http://www.shippinginspectionbd.com/verify?cert=CERT-2026-0001",
+            width: 150,
+            height: 150,
+            colorDark: "#1a5276",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+        });
+    </script> -->
